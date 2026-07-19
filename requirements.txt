@@ -1,0 +1,11 @@
+langchain
+langgraph
+langchain-core
+langchain-community
+langchain-ollama
+sentence-transformers
+faiss-cpu
+pymupdf
+numpy
+pandas
+python-dotenv
